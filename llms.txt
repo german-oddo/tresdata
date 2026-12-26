@@ -39,6 +39,7 @@ El equipo de TresData tiene experiencia liderando la estrategia de cibersegurida
 
 ## Blog
 
+- [Ataques con IA: qué está pasando y cómo defenderse con agentes en tiempo real](https://tresdata.uy/blog/ataques-con-ia/): Los ataques con agentes de IA ya golpean a gobiernos, bancos y empresas. Qué está pasando en el mundo y cómo usar agentes que vigilan y bloquean en tiempo real.
 - [COBIT 7: qué trae el nuevo marco de gobierno de TI de ISACA](https://tresdata.uy/blog/cobit-7/): ISACA presentó COBIT 7: plataforma digital, 5 dominios y 40 objetivos, evaluaciones en tres niveles y foco en riesgos emergentes como la IA. Qué cambia y cómo prepararse.
 
 ## Preguntas frecuentes
